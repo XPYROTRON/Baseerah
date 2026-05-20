@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="0.55" stop-color="#123d5a"/><stop offset="1" stop-color="#d7a84b"/></linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#g)"/>
+  <path d="M158 182c52-24 90-16 116 15v185c-38-28-78-35-116-17z" fill="#fff" opacity=".92" filter="url(#s)"/>
+  <path d="M354 182c-52-24-90-16-116 15v185c38-28 78-35 116-17z" fill="#f9fafb" opacity=".82" filter="url(#s)"/>
+  <text x="257" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="118" font-weight="900" fill="#ffe29a">?</text>
+  <path d="M343 111c-54 16-82 74-58 124 10 21 27 37 47 47-42-2-80-28-96-68-23-57 9-121 73-143 14-5 29-7 43-7-4 15-7 31-9 47z" fill="#fff" opacity=".88"/>
+  <circle cx="362" cy="110" r="13" fill="#ffe29a"/>
+</svg>
